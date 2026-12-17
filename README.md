@@ -1,12 +1,14 @@
 # 🗳️ PyVotação — Análise e Apuração de Dados Eleitorais
 
 Script em Python desenvolvido para automatizar a apuração de votos de uma eleição estadual a partir de uma base de dados em CSV, substituindo a contagem manual por um relatório estatístico rápido e preciso.
+ 
 
 ---
 
 ## 🎯 Sobre o Projeto
 
 O objetivo deste projeto é processar um conjunto de dados eleitorais (`dados_eleicao.csv`) contendo registros com **ID do eleitor**, **Município** e **Candidato**, consolidando os resultados e exportando um relatório final formatado em texto.
+Além disso, colocar em prática conhecimentos básicos e demonstrar progressão no conhecimento da linguagem, visto que é um projeto guiado (não original).
 
 ### Funcionalidades
 - **Leitura e tratamento de dados:** Leitura linha a linha do arquivo CSV ignorando o cabeçalho.
